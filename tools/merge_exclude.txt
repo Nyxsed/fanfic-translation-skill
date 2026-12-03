@@ -1,0 +1,22 @@
+# Регулярки по английской части строки (без учёта регистра): такие строки не попадают ни в базу, ни в черновик.
+# Сюда идут шутки, фанфик-специфичные прозвища, OC и случайные слова. Пополняйте при пересборке.
+muggle\(s\)
+\bansla\b|\bjosiah\b|mirror cellar|\blawry\b|doris purkiss|stubby boardman|hobgoblins
+\bmunter\b|brush-ticklers|pampawaums|oklahoma|pda agreement|\bickle\b|biggus|joltycart|moldywart
+loony luna|wit beyond measure|constant vigilance|tuck in!|firelegs|firearms|pumbles|plumbers
+^eric$|^bob$|cinnabar|perkins|^bug\b|veiled woman|whistling staves|singing steel|zog wax|vixen combs
+shoe-clown|bumditch|choad|floridian|mortwood|redwood beetlejuice|sunderland|dream diary|agate crowe
+isobel|mossacks|alyza|rosina|autumn plums|^oriel|lower hogsfield|^flame|girlfriend|potter-spotter
+laburnum|self-fertilizing|louise hinter|ferula|alfred langley|tummy-rumble|solemnly swear|ickle prefect
+snogging|umbitch|kermit|sloth grip|wilhelmina|chamisomile|grimlake|non-offensive|invisibility marque
+bouchir|fever fudge|scurvy-grass|confusing and|come and go|wolpertingers|doria hangley|anti noxious
+dante's array|dumbledore's array|defense association|umgubular|shoulderwart|foldyshorts|mustardshorts
+surfingshorts|montapuke|malploy|malplayed|^rotter|agatha solar|agatha chubb|dillydally|arkansas giggly
+fizzing whizbee|harry christmas|purge and dowse|hair-thickening|long march|weasley is our king
+tradger|flying cougars|zhevra|bleuox|amarillian|ivermorny|bluesky|youngyew|cocoa boa|headless hats
+homework planner|dai llewellyn|urquhart|willy widdershins|pottah|paw-ter|potterer|note-lizard
+message-lizard|chuddington|moondust|chatty cat|dandelion oaks|bagrin|^jinx$|shavdy|longhike
+lilly gnash|cantle snow|heliopaths|bleeding loch|screaming demise|maledictive demise
+the manor|room on the seventh floor|boxing day|petrified / frozen|lemon tart|you wish|scared,
+giggle water|tailgating|malham cove|tipsy dragon|jack the ripper|the yanks|the jerrys
+groundskeeper \(|^hospital \(|white tomb|\(weasley\) jumpers|toujours
